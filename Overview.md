@@ -15,7 +15,7 @@ Examples of telescopes that have been loaned out as library telescopes:
 * [Heritage 130mm](https://milehighastro.com/products/heritage-130-table-top-dobsonian) Dobsonian reflector
 
 Notable early adopters in Canada:
-* the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs
+* the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The [FAAQ](https://faaq.org/wp/biblioscope/) is maintaining a list of libraries with _biblioscopes_ in Québec.
 * the Fraser Valley area in British Columbia, with some scopes donated by the Mission Heritage Association
 * the first library telescope in Canada may have been at Robertson Library of the [University of Prince Edward Island](https://www.cbc.ca/news/canada/prince-edward-island/pei-library-telescope-1.3589579), which loans items to the general public.
 
