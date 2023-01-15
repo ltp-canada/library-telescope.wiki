@@ -19,8 +19,14 @@ Notable early adopters in Canada:
 * the Fraser Valley area in British Columbia, with some scopes donated by the Mission Heritage Association
 * the first library telescope in Canada may have been at Robertson Library of the [University of Prince Edward Island](https://www.cbc.ca/news/canada/prince-edward-island/pei-library-telescope-1.3589579), which loans items to the general public.
 
-Somewhat strangely, these large population centres currently don't seem to have any library telescopes:
+Somewhat strangely, these large population centres currently don't seem to have any library telescopes at all:
 * Toronto
 * Central Montréal (although Laval does have _biblioscopes_
 * Vancouver
 * Calgary
+
+Out of the 13 territories and provinces, 4 have no library telescopes:
+* Manitoba
+* Yukon
+* Northwest Territories
+* Nunavut
