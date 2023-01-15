@@ -14,6 +14,6 @@ Telescopes that have been loaned out as library telescopes include:
 * [Zhumell 114mm](https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope) Dobsonian reflector, similar to the Orion StarBlast
 * [Heritage 130mm](https://milehighastro.com/products/heritage-130-table-top-dobsonian) Dobsonian reflector
 
-Notable early adopters in Canada include:
+Notable early adopters in Canada:
 * the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs
 * the Fraser Valley area in British Columbia, with some scopes donated by the Mission Heritage Association
