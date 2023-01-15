@@ -13,7 +13,7 @@ Ways of reducing costs:
 Possible sources of funding for the purchase of library telescopes:
 * the libraries themselves
 * government programs
-* [RASC](https://rasc.ca/), the Royal Astronomical Society of Canada
+* the [Royal Astronomical Society of Canada](https://rasc.ca/)
 * donations from philanthropic organizations, amateur astronomy clubs, or individuals
 
 The RASC has two programs that may be a source of funding (?):
