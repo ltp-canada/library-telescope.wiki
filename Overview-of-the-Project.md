@@ -7,5 +7,5 @@ It has spread to other libraries in the US, Canada, The Netherlands, and other p
 The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust. 
 
 The kinds of telescopes that have been loaned out as library telescopes include
-* [Orion StarBlast] 4.5" Dobsonian reflector (https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015)
-* [Zhumell 114] (https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope), similar to the Orion StarBlast
+* [Orion StarBlas 4.5" Dobsonian reflector](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015)
+* [Zhumell 114](https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope), similar to the Orion StarBlast
