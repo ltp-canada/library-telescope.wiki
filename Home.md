@@ -6,3 +6,5 @@ Welcome to the library-telescope wiki!
 [High level stats for library telescopes in Canada](https://github.com/ltp-canada/library-telescope/wiki/High-level-stats-on-library-telescopes-in-Canada)
 
 [Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada)
+
+[Examples of high demand at some branches](https://github.com/ltp-canada/library-telescope/wiki/Examples-of-high-demand-at-some-branches)
