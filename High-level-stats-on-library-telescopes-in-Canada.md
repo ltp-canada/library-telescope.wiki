@@ -7,6 +7,9 @@ Sources:
 * [StatCan census data](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901) 
 * [Mary Cavanaugh of the University of Ottawa](https://mfcavanagh.wordpress.com/) compiled [counts of the number of public libraries](https://mfcavanagh.files.wordpress.com/2019/05/publib_count_ca_2019-2.pdf) in Canada. This data is surprisingly difficult to obtain.
 
+**About 3% of public library branches in Canada have a library telescope available to loan to the general public.**
+(In the US, the number is about 4%.)
+
 Pictures of details from the spreadsheet:
 
 ![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558490-09196e65-3468-4a26-8b74-b2f4811045b0.png)
