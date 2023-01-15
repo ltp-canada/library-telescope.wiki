@@ -1,4 +1,4 @@
-Welcome to the library-telescope wiki! 
+Getting started info: 
 * see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 * see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general.
 * in this context, a library telescope is necessarily available to members of the public, typically through a public library.
