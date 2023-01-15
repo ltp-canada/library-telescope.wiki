@@ -25,7 +25,7 @@ Somewhat strangely, these large population centres currently don't seem to have 
 * Vancouver
 * Calgary
 
-Out of the 13 territories and provinces, 4 have no library telescopes:
+Out of the 13 territories and provinces, 4 have no library telescopes at all:
 * Manitoba
 * Yukon
 * Northwest Territories
