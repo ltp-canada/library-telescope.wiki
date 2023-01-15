@@ -2,3 +2,5 @@ Welcome to the library-telescope wiki! See the [github docs for editing wiki con
 
 
 [High level stats for library telescopes in Canada](https://github.com/ltp-canada/library-telescope/wiki/High-level-stats-on-library-telescopes-in-Canada)
+
+[Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada)
