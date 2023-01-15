@@ -9,6 +9,5 @@ Sources:
 
 Pictures of details from the spreadsheet:
 
-![simple picture](https://user-images.githubusercontent.com/122741267/212554452-71081f14-904e-496d-9392-b62cd33cb1c1.png)
 ![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558490-09196e65-3468-4a26-8b74-b2f4811045b0.png)
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
