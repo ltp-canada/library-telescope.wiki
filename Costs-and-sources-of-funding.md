@@ -1,6 +1,6 @@
 The cost will vary, based on the kind of telescope and the modifications made to it (if any).
 
-This example totals $540 CAD: 
+This example totals $540 CAD (about $400 US): 
 * Orion StarBlast telescope $355 CAD before tax
 * replace the two stock eyepieces with a single Celestron zoom eyepiece $105 CAD before tax
 * add shipping, perhaps $50 CAD
