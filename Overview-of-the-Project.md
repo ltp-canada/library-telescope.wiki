@@ -12,5 +12,5 @@ Telescopes that have been loaned out as library telescopes include:
 * [Heritage 130mm](https://milehighastro.com/products/heritage-130-table-top-dobsonian) Dobsonian reflector
 
 Notable early adopters in Canada include:
-* the province of Québec, where *bibiloscopes*, as they are called in Québec, are usually supported by the enthusiasm of local astronomy clubs
+* the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs
 * the Fraser Valley area in British Columbia, with some scopes donated by the Mission Heritage Association
