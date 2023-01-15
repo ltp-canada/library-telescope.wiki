@@ -4,7 +4,10 @@ The idea started in New Hampshire in December 2008, with the [New Hampshire Astr
 
 It has spread to other libraries in the US, Canada, The Netherlands, and other places. [librarytelescope.org](https://www.librarytelescope.org/) maintains a list of known public libraries than lend telescopes, but its data may not be complete.
 
-The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust. 
+The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust. Funding sources might include:
+* libraries
+* donations from local astronomy clubs, individuals, or philanthropic organizations
+* government funding programs
 
 Telescopes that have been loaned out as library telescopes include:
 * [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) Dobsonian reflector
