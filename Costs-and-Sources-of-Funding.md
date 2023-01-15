@@ -1,0 +1,25 @@
+The cost will vary, based on the kind of telescope and the modifications made to it (if any).
+
+This example totals $540 CAD: 
+* Orion StarBlast telescope $355 CAD before tax
+* replace the two stock eyepieces with a single Celestron zoom eyepiece $105 CAD before tax
+* add shipping, perhaps $50 CAD
+* miscellaneous costs for accessories, printing manuals, perhaps $30
+
+Ways of reducing costs:
+* bulk purchases
+* non-profit organizations usually pay no sales tax (correct?)
+
+Possible sources of funding for the purchase of library telescopes:
+* the libraries themselves
+* government programs
+* [RASC](https://rasc.ca/), the Royal Astronomical Society of Canada
+* donations from philanthropic organizations, amateur astronomy clubs, or individuals
+
+The RASC has two programs that may be a source of funding (?):
+* NexGen 
+* special projects
+
+There may also be sources of funding specific to a given jurisdiction. 
+
+For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the Yukon Community Development Fund. 
