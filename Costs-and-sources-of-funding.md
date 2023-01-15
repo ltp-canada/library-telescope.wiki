@@ -20,4 +20,4 @@ The RASC has two programs that may be a source of funding (?):
 * NexGen 
 * special projects
 
-There may also be sources of funding specific to a given jurisdiction. For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the Yukon Community Development Fund. 
+There may also be sources of funding specific to a given jurisdiction. For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the [Yukon Community Development Fund](https://yukon.ca/en/community-development-fund-application). 
