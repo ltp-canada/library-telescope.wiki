@@ -10,3 +10,5 @@ Getting started info:
 [High level stats for library telescopes in Canada](https://github.com/ltp-canada/library-telescope/wiki/High-level-stats-on-library-telescopes-in-Canada)
 
 [Examples of high demand at some branches](https://github.com/ltp-canada/library-telescope/wiki/Examples-of-high-demand-at-some-branches)
+
+[Costs and Sources of Funding](https://github.com/ltp-canada/library-telescope/wiki/Costs-and-Sources-of-Funding)
