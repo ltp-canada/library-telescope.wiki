@@ -7,6 +7,8 @@ Sources:
 * [StatCan census data](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901) 
 * [Mary Cavanaugh of the University of Ottawa](https://mfcavanagh.wordpress.com/) compiled [counts of the number of public libraries](https://mfcavanagh.files.wordpress.com/2019/05/publib_count_ca_2019-2.pdf) in Canada. This data is surprisingly difficult to obtain.
 
-In case you can't open the spreadsheet, here's a [simple picture](https://user-images.githubusercontent.com/122741267/212554452-71081f14-904e-496d-9392-b62cd33cb1c1.png) of it.
+In case you can't open the spreadsheet, here's a picture:
+
+![simple picture](https://user-images.githubusercontent.com/122741267/212554452-71081f14-904e-496d-9392-b62cd33cb1c1.png) of it.
 
 ![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
