@@ -4,7 +4,7 @@ The idea started in New Hampshire in December 2008, with the [New Hampshire Astr
 
 It has spread to other libraries in the US, Canada, The Netherlands, and other places. [librarytelescope.org](https://www.librarytelescope.org/) maintains a list of known public libraries than lend telescopes, but its data may not be complete.
 
-Here's an example of a library telescope in The Netherlands:
+Here's an example of a library telescope in The Netherlands. It has been modified to make it more robust, and easier to maintain for the librarians:
 
 ![starblast-netherlands-small](https://user-images.githubusercontent.com/122741267/212572156-5253ab08-c3ba-4ed1-aff8-e94cbfbe36ff.png)
 
