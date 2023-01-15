@@ -4,7 +4,7 @@ Attached is a spreadsheet named [CanadaSummaryExcel.xls.](https://github.com/ltp
 
 Sources:
 * [database at librarytelescope.org](https://www.librarytelescope.org/locations/canada), as of 2023-01
-* [StatCan census data](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901) 
+* [StatCan census data](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901) for 2022
 * [Mary Cavanaugh of the University of Ottawa](https://mfcavanagh.wordpress.com/) compiled [counts of the number of public libraries](https://mfcavanagh.files.wordpress.com/2019/05/publib_count_ca_2019-2.pdf) in Canada. This data is surprisingly difficult to obtain.
 
 According to this data, **about 3% of public library branches in Canada have a library telescope available to loan to the general public.**
