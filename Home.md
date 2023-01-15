@@ -3,7 +3,7 @@ Getting started info:
 * see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general.
 * see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 
-[Overview of the Project](https://github.com/ltp-canada/library-telescope/wiki/Overview-of-the-Project)
+[Overview](https://github.com/ltp-canada/library-telescope/wiki/Overview)
 
 [Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada)
 
