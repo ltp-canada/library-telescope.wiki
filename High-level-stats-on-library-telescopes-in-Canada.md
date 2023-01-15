@@ -9,5 +9,4 @@ Sources:
 
 In case you can't open the spreadsheet, here's a [simple picture](https://user-images.githubusercontent.com/122741267/212554452-71081f14-904e-496d-9392-b62cd33cb1c1.png) of it.
 
-Note the graph:
 ![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
