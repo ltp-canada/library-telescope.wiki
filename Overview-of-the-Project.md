@@ -1,0 +1,11 @@
+This project is for getting more user-friendly telescopes into public libraries in Canada.
+
+The idea started in New Hampshire in December 2008, with the [New Hampshire Astronomical Society](http://nhastro.com/ltp.php).
+
+It has spread to other libraries in the US, Canada, The Netherlands, and other places. [librarytelescope.org](https://www.librarytelescope.org/) maintains a list of known public libraries than lend telescopes, but its data may not be complete.
+
+The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust. 
+
+The kinds of telescopes that have been loaned out as library telescopes include
+* [Orion StarBlast] 4.5" Dobsonian reflector (https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015)
+* [Zhumell 114] (https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope), similar to the Orion StarBlast
