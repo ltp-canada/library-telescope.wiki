@@ -1,4 +1,4 @@
-This project is for getting more user-friendly telescopes into public libraries in Canada. The telescopes are loaned out to patrons, much like a book, and often part of a *library of things*.
+This project is for getting more user-friendly telescopes into public libraries in Canada. The telescopes are loaned out to patrons, much like a book, and often part of a [library of things](https://en.wikipedia.org/wiki/Library_of_Things).
 
 The idea started in New Hampshire in December 2008, with the [New Hampshire Astronomical Society](http://nhastro.com/ltp.php).
 
