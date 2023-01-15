@@ -13,4 +13,6 @@ In case you can't open the spreadsheet, here's a picture:
 
 And here's a blow up of the chart:
 
-![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
+![stats-canada-graph](https://user-
+![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558490-09196e65-3468-4a26-8b74-b2f4811045b0.png)
+images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
