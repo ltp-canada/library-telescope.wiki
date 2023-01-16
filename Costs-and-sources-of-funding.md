@@ -18,7 +18,7 @@ Possible sources of funding for the purchase of library telescopes:
 * combining various sources is of course possible as well
 
 The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two programs that _may_ be a source of funding (?):
-* NexGen 
+* [NextGen](https://www.rasc.ca/nextgen)
 * special projects
 
 There may also be sources of funding specific to a given jurisdiction. For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the [Yukon Community Development Fund](https://yukon.ca/en/community-development-fund-application). 
