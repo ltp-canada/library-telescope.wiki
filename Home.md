@@ -4,6 +4,8 @@ Getting started info:
 * **you can contribute to these wiki pages directly**. All you need is a github.com account. Go for it.
 * see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
 
+![oriontelescope](https://user-images.githubusercontent.com/122741267/212773012-9d970067-000e-4f5f-8ad5-ab5e0683f555.png)
+
 [Overview](https://github.com/ltp-canada/library-telescope/wiki/Overview)
 
 [Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada)
