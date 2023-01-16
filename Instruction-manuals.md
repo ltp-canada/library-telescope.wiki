@@ -4,4 +4,4 @@ English:
 
 En français:
 
-[[Club d'astronomie de Rimouski](http://www.astrorimouski.net/club/license-de-diffusion/)](http://www.astrorimouski.net/club/biblioscope/documentation/manuel/)
+[Club d'astronomie de Rimouski](http://www.astrorimouski.net/club/biblioscope/documentation/manuel/)
