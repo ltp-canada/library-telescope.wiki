@@ -13,5 +13,4 @@ According to this data, **about 3% of public library branches in Canada have a l
 Pictures of details from the spreadsheet:
 
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212780490-cab967cd-c9ac-47b0-bd56-5db9b238e3c2.png)
-![stats-canada-graph](https://user-images.githubusercontent.com/122741267/212558490-09196e65-3468-4a26-8b74-b2f4811045b0.png)
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
