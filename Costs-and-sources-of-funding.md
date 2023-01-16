@@ -25,3 +25,4 @@ There may also be sources of funding specific to a given jurisdiction. For examp
 
 Philanthropic organizations:
 * [Kimberley Foundation ](https://fopl.ca/news/new-grants-for-small-canadian-libraries/) has grants for library collections
+* a [Lions Club](https://www.facebook.com/clublionsdebic/) donated a scope in Rimouski
