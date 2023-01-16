@@ -17,6 +17,13 @@ Possible sources of funding for the purchase of library telescopes:
 * donations from philanthropic organizations, amateur astronomy clubs, or individuals
 * combining various sources is of course possible as well
 
+The case of Rimouski is an interesting one. Their [sources of funding](http://www.astrorimouski.net/club/biblioscope/donateurs/):
+* scope #1: and individual donor (and member of the local astronomy club)
+* scope #1: the local astronomy club itself
+* scope #3: the local _Lions Club_
+* scopes #4-#10: the library itself
+
+
 The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two programs that _may_ be a source of funding (?):
 * [NextGen](https://www.rasc.ca/nextgen)
 * [Special Projects Program](https://rasc.ca/special-projects-program). The amount available per project per year isn't large.
