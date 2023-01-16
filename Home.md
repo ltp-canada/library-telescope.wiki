@@ -12,4 +12,4 @@ Getting started info:
 
 [Examples of high demand at some branches](https://github.com/ltp-canada/library-telescope/wiki/Examples-of-high-demand-at-some-branches)
 
-[Costs and sources of funding](https://github.com/ltp-canada/library-telescope/wiki/Costs-and-Sources-of-Funding)
+[Costs and funding](https://github.com/ltp-canada/library-telescope/wiki/Costs-and-funding)
