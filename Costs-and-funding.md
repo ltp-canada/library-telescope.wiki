@@ -37,3 +37,4 @@ Examples of funding sources:
 Possibly useful links:
 * [public library grants in Manitoba](https://www.gov.mb.ca/chc/grants/libraries_grants.html)
 * [grants from the province of Saskatchewan](https://www.saskculture.ca/programs/funding-programs/find-a-grant)
+* [Saskatchewan Library Association](https://saskla.ca/)
