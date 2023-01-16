@@ -15,10 +15,9 @@ Possible sources of funding for the purchase of library telescopes:
 * the libraries themselves
 * government programs
 * donations from philanthropic organizations, amateur astronomy clubs, or individuals
-* the [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC)
 * combining various sources is of course possible as well
 
-The RASC has two programs that may be a source of funding (?):
+The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two programs that _may_ be a source of funding (?):
 * NexGen 
 * special projects
 
