@@ -16,4 +16,6 @@ Getting started info:
 
 [Costs and funding](https://github.com/ltp-canada/library-telescope/wiki/Costs-and-funding)
 
+[Instruction manuals](https://github.com/ltp-canada/library-telescope/wiki/Instruction-manuals)
+
 [3D printing of components](https://github.com/ltp-canada/library-telescope/wiki/3D-printing-of-components)
