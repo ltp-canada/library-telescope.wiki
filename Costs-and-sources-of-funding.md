@@ -19,7 +19,7 @@ Possible sources of funding for the purchase of library telescopes:
 
 The case of Rimouski is an interesting one. Their [sources of funding](http://www.astrorimouski.net/club/biblioscope/donateurs/):
 * scope #1: and individual donor (and member of the local astronomy club)
-* scope #1: the local astronomy club itself
+* scope #2: the local astronomy club itself
 * scope #3: the local _Lions Club_
 * scopes #4-#10: the library itself
 
