@@ -4,7 +4,9 @@ The idea started in New Hampshire in December 2008, with the [New Hampshire Astr
 
 It has spread to other libraries in the [US](https://www.librarytelescope.org/locations/usa), [Canada](https://www.librarytelescope.org/locations/canada), [Europe](https://www.librarytelescope.org/locations/europe), and other places. The volunteers at [librarytelescope.org](https://www.librarytelescope.org/) maintain a list of known public libraries than lend telescopes, but its data may not be complete.
 
-The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust for heavy use by patrons who are often not familiar with such instruments. Here's an example of a library telescope in The Netherlands. This _Orion StarBlast_ telescope has been modified to make it easier to maintain for the librarians:
+The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust for heavy use by patrons who are often not familiar with such instruments. 
+
+Here's an example of a library telescope in The Netherlands. This _Orion StarBlast_ telescope has been modified to make it easier to maintain for the librarians:
 
 ![starblast-netherlands-small](https://user-images.githubusercontent.com/122741267/212572156-5253ab08-c3ba-4ed1-aff8-e94cbfbe36ff.png)
 
