@@ -1,4 +1,4 @@
-The cost will vary, based on the kind of telescope and the modifications made to it (if any).
+**The cost will vary, based on the kind of telescope and the modifications made to it (if any).**
 
 This example totals $540 CAD (about $400 US): 
 * _Orion StarBlast_ telescope $355 CAD before tax
