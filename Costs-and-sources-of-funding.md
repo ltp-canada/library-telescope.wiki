@@ -21,7 +21,7 @@ The case of Rimouski is an interesting one. Their [sources of funding](http://ww
 * scope #1: and individual donor (and member of the local astronomy club)
 * scope #2: the local astronomy club itself
 * scope #3: the local _Lions Club_
-* scopes #4-#10: the library itself
+* scopes #4-#10: the library itself purchased these scopes
 
 
 The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two programs that _may_ be a source of funding (?):
