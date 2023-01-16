@@ -1,6 +1,6 @@
 Here are some basic high-level stats compiled in January 2023.
 
-Attached is a spreadsheet named [CanadaSummaryExcel.xls.](https://github.com/ltp-canada/library-telescope/files/10420716/CanadaSummaryExcel.xls)
+Attached is a spreadsheet named [CanadaSummaryExcel.xls](https://github.com/ltp-canada/library-telescope/files/10429974/CanadaSummaryExcel.xls)
 
 Sources:
 * [database at librarytelescope.org](https://www.librarytelescope.org/locations/canada), as of 2023-01
