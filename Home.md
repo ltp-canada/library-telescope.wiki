@@ -13,3 +13,5 @@ Getting started info:
 [Examples of high demand at some branches](https://github.com/ltp-canada/library-telescope/wiki/Examples-of-high-demand-at-some-branches)
 
 [Costs and funding](https://github.com/ltp-canada/library-telescope/wiki/Costs-and-funding)
+
+[3D printing of components](https://github.com/ltp-canada/library-telescope/wiki/3D-printing-of-components)
