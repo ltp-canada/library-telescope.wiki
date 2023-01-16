@@ -22,3 +22,7 @@ The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two prog
 * [Special Projects Program](https://rasc.ca/special-projects-program). The amount available per project per year isn't large.
 
 There may also be sources of funding specific to a given jurisdiction. For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the [Yukon Community Development Fund](https://yukon.ca/en/community-development-fund-application). 
+
+Philanthropic organizations:
+* [Kimberley Foundation ](https://fopl.ca/news/new-grants-for-small-canadian-libraries/)
+* Kimberley Foundation 
