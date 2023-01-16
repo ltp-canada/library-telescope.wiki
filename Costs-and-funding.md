@@ -33,4 +33,3 @@ There may also be sources of funding specific to a given jurisdiction. For examp
 Philanthropic organizations:
 * the [Kimberley Foundation ](https://fopl.ca/news/new-grants-for-small-canadian-libraries/) has grants for library collections
 * a [Lions Club](https://www.facebook.com/clublionsdebic/) donated a scope in Rimouski
-* the _Bill and Melinda Gates Foundation_ provided grants for computers to Newfoundland and Labrador, and [Nova Scotia](https://www.gatesfoundation.org/Ideas/Media-Center/Press-Releases/1999/11/Nova-Scotias-Regional-Public-Libraries)
