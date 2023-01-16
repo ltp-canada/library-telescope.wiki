@@ -2,7 +2,7 @@
 
 The idea started in New Hampshire in December 2008, with the [New Hampshire Astronomical Society](http://nhastro.com/ltp.php).
 
-It has spread to other libraries in the US, Canada, The Netherlands, and other places. [librarytelescope.org](https://www.librarytelescope.org/) maintains a list of known public libraries than lend telescopes, but its data may not be complete.
+It has spread to other libraries in the [US](https://www.librarytelescope.org/locations/usa), [Canada](https://www.librarytelescope.org/locations/canada), [Europe](https://www.librarytelescope.org/locations/europe), and other places. [librarytelescope.org](https://www.librarytelescope.org/) maintains a list of known public libraries than lend telescopes, but its data may not be complete.
 
 The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust. Here's an example of a library telescope in The Netherlands. This _Orion StarBlast_ telescope has been modified to make it easier to maintain for the librarians:
 
