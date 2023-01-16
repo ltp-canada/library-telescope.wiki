@@ -30,7 +30,9 @@ The [Royal Astronomical Society of Canada](https://rasc.ca/) (RASC) has two prog
 
 There may also be sources of funding specific to a given jurisdiction. For example, in the Yukon, some funding for construction at the observatory near Whitehorse had some funding from the [Yukon Community Development Fund](https://yukon.ca/en/community-development-fund-application). 
 
-Possible funding sources and useful links:
+Examples of funding sources:
 * the [Kimberley Foundation ](https://fopl.ca/news/new-grants-for-small-canadian-libraries/) has grants for library collections
 * a [Lions Club](https://www.facebook.com/clublionsdebic/) donated a scope in Rimouski
+
+Possibly useful links:
 * [public library grants in Manitoba](https://www.gov.mb.ca/chc/grants/libraries_grants.html)
