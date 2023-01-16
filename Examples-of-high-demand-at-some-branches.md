@@ -1,4 +1,4 @@
-These numbers are rather impressive:
+**These numbers are rather impressive**:
 
 ![demand-ottawa](https://user-images.githubusercontent.com/122741267/212559052-e0c4cce0-138f-4580-b260-e7d54c1c023b.png)
 
