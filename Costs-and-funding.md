@@ -13,8 +13,8 @@ Ways of reducing costs:
 
 Possible sources of funding for the purchase of library telescopes:
 * the libraries themselves
-* [federal government programs](https://ised-isde.canada.ca/site/choose-science/en/government-canada-and-stem)
 * donations from philanthropic organizations, amateur astronomy clubs, or individuals
+* [federal government programs](https://ised-isde.canada.ca/site/choose-science/en/government-canada-and-stem)?
 * combining various sources is of course possible as well
 
 The case of Rimouski is an interesting one. Their [sources of funding](http://www.astrorimouski.net/club/biblioscope/donateurs/):
