@@ -9,7 +9,7 @@ This example totals $540 CAD (about $400 US):
 Ways of reducing costs:
 * bulk purchases
 * non-profit organizations usually pay no sales tax (correct?)
-* discounts for members of the [Astronomical League](https://www.astroleague.org/celestial-savings)
+* discounts for members of the [Astronomical League](https://www.astroleague.org/celestial-savings) might be applicable
 
 Possible sources of funding for the purchase of library telescopes:
 * the libraries themselves
