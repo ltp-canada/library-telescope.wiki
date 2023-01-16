@@ -9,6 +9,7 @@ This example totals $540 CAD (about $400 US):
 Ways of reducing costs:
 * bulk purchases
 * non-profit organizations usually pay no sales tax (correct?)
+* discounts for members of the [Astronomical League](https://www.cbc.ca/news/canada/prince-edward-island/pei-library-telescope-1.3589579)
 
 Possible sources of funding for the purchase of library telescopes:
 * the libraries themselves
