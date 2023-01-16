@@ -1,3 +1,4 @@
+[Getting started with 3D printing](https://www.instructables.com/3D-Printing-Basics/0
 
 Existing source files for 3D printing:
 * [Hacks and fixes page](https://www.librarytelescope.org/program-admin/hacks-and-fixes) on librarytelescope.org
