@@ -1,6 +1,6 @@
 [Getting started with 3D printing](https://www.instructables.com/3D-Printing-Basics/0)
 
-Existing source files for 3D printing:
+Existing .stl files for 3D printing:
 * [Hacks and fixes page](https://www.librarytelescope.org/program-admin/hacks-and-fixes) on librarytelescope.org
 * [Thingiverse](https://www.thingiverse.com) is a good source. Here's what it has [StarBlast](https://www.thingiverse.com/search?q=starblast&page=1&type=things&sort=relevant)
 
