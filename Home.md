@@ -1,7 +1,7 @@
 Getting started info: 
 * in this context, a *library telescope* is available to members of the public, typically through a public library.
 * see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general.
-* see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
+* see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content), if you wish to contribute directly to these wiki pages. (You will need a github account.)
 
 [Overview](https://github.com/ltp-canada/library-telescope/wiki/Overview)
 
