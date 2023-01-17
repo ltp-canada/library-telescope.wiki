@@ -37,7 +37,7 @@ Some early adopters in Canada:
 
 Somewhat strangely, these large population centres currently don't seem to have any library telescopes at all:
 * Toronto
-* Central Montréal (although _biblioscopes_ are in the surrounding suburbs)
+* Central Montréal (although _biblioscopes_ are found in Laval and the surrounding suburbs)
 * Vancouver
 * Calgary
 
