@@ -17,5 +17,5 @@ Pictures of details from the spreadsheet:
 
 In Canada, notable hot spots for library telescopes are:
 * Québec, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
-* Fraser Valley (BC), where the [Celestron FirstScope 76mm](https://www.celestron.com/products/firstscope-telescope) is popular
+* Fraser Valley (BC), where the [Celestron FirstScope (76mm)](https://www.celestron.com/products/firstscope-telescope) is popular
 * Ottawa, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
