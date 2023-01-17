@@ -9,7 +9,7 @@
 
 [St. Catharines ON](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html) - 2021-07-26
 
-[Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration)
+[Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration) - 2022-07-07
 
 [link](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html)
 
