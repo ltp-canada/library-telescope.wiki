@@ -1,7 +1,7 @@
 
-[Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411)
+[Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411) - 2018-04-30
 
-[Fraser Valley](https://www.peacearchnews.com/community/see-whats-up-when-you-borrow-a-telescope-from-the-library/)
+[Fraser Valley](https://www.peacearchnews.com/community/see-whats-up-when-you-borrow-a-telescope-from-the-library/) - 2018-04-24
 
 [Fraser Valley promotional video](https://www.fvrl.bc.ca/telescopes.php)
 
