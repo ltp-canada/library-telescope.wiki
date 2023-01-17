@@ -5,9 +5,9 @@
 
 [Fraser Valley promotional video](https://www.fvrl.bc.ca/telescopes.php)
 
-[St. Catharines ON and Niagara RASC, 2021-07-21](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html) - 2021-07-21
+[St. Catharines ON](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html) - 2021-07-21
 
-[St. Catharines ON, 2021-07-26](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html)
+[St. Catharines ON](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html) - 2021-07-26
 
 [Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration)
 
