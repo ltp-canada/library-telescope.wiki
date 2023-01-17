@@ -16,7 +16,7 @@ Funding sources might include:
 * donations from local astronomy clubs, individuals, or philanthropic organizations
 * government funding programs
 
-Examples of telescopes that have been loaned out as library telescopes:
+Examples of telescopes that have been loaned out as library telescopes in Canada:
 * [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) Dobsonian reflector (likely the most popular choice)
 * [Sky-Watcher Heritage 76mm Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) (popular in the Fraser Valley, BC)
 * [Celestron FirstScope 76mm](https://www.celestron.com/products/firstscope-telescope)
