@@ -18,7 +18,7 @@ Funding sources might include:
 
 Examples of telescopes that have been loaned out as library telescopes:
 * [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) Dobsonian reflector (likely the most popular choice)
-* [Sky-Watcher Heritage 76mm Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/)
+* [Sky-Watcher Heritage 76mm Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) (popular in the Fraser Valley, BC)
 * [Celestron FirstScope 76mm](https://www.celestron.com/products/firstscope-telescope)
 * [Sky-Watcher 6" Dobsonians](https://www.skywatcher.com/product/dob-6-traditional/) (and 8" models)
 * [Zhumell 114mm](https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope) Dobsonian reflector, similar to the Orion StarBlast
