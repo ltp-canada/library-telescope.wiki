@@ -24,7 +24,7 @@
 
 2016-12-26 [I.P.E.](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
 
-2019 Printemps [loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
+2019 Printemps [Rimouski](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
 
 2020-01-31 [Québec](https://www.versants.com/engouement-pour-le-telescope/)
 
