@@ -1,9 +1,13 @@
 
 [Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411) - 2018-04-30
 
+[Fraser Valley](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html) - 2018-04-30
+
 [Fraser Valley](https://www.peacearchnews.com/community/see-whats-up-when-you-borrow-a-telescope-from-the-library/) - 2018-04-24
 
 [Fraser Valley promotional video](https://www.fvrl.bc.ca/telescopes.php)
+
+[Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931) - 2019-06-18
 
 [St. Catharines ON](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html) - 2021-07-21
 
@@ -11,9 +15,6 @@
 
 [Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration) - 2022-07-07
 
-[Fraser Valley](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html) - 2018-04-30
-
-[Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931) - 2019-06-18
 
 [Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7) - 2019-08-29
 
