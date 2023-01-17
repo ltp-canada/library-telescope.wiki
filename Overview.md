@@ -23,7 +23,13 @@ Examples of telescopes that have been loaned out as library telescopes:
 * [Sky-Watcher 6" Dobsonians](https://www.skywatcher.com/product/dob-6-traditional/) (and 8" models)
 * [Zhumell 114mm](https://zhumell.com/products/zhumell-z114-portable-altazimuth-reflector-telescope) Dobsonian reflector, similar to the Orion StarBlast
 
-Notable early adopters in Canada:
+**Notable hot spots** for library telescopes in Canada:
+* Québec, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular as a _biblioscope_
+* Fraser Valley (BC), where the [Sky-Watcher Heritage (76mm) Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) is popular
+* Ottawa, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
+
+
+Some early adopters in Canada:
 * the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The FAAQ is maintaining a [list of libraries with _biblioscopes_ in Québec](https://faaq.org/wp/biblioscope/).
 * the [Fraser Valley Regional Library](https://fvrl.bibliocommons.com/v2/record/S21C1760575) in British Columbia, with some scopes donated by the Mission Heritage Association
 * the [Ottawa Public Library](https://ottawa.bibliocommons.com/v2/search?locale=en-CA&query=telescope&searchType=keyword&f_FORMAT=DEVICE&page=1)
