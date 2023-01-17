@@ -18,7 +18,7 @@
 [Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7)
 
 
-En français
+**En français**
 
 [Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
 
