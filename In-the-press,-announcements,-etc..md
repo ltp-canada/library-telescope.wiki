@@ -30,7 +30,7 @@
 
 [La Malbaie](https://cihofm.com/news/a-la-malbaie-les-usagers-de-la-bibliotheque-laure-conan-pourront-emprunter-des-telescopes/)
 
-[loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
+2019 Printemps [loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
 
 [Saint-Félicien](https://www.ville.stfelicien.qc.ca/fr/citoyens/nouvelles-evenements/programme-biblioscope-a-la-bibliotheque-2021-06-01/)
 
