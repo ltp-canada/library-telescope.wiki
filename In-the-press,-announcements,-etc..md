@@ -22,18 +22,16 @@
 
 **En français**
 
-2020-02-14 [Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
-
 2016-12-26 [I.P.E.](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
+
+2019 Printemps [loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
+
+2020-01-31 [Québec](https://www.versants.com/engouement-pour-le-telescope/)
+
+2020-02-14 [Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
 
 2022-09-09 [La Malbaie](https://www.ville.lamalbaie.qc.ca/lancement-du-programme-biblioscope-a-la-bibliotheque-laure-conan/)
 
 [La Malbaie](https://cihofm.com/news/a-la-malbaie-les-usagers-de-la-bibliotheque-laure-conan-pourront-emprunter-des-telescopes/)
 
-2019 Printemps [loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
-
 [Saint-Félicien](https://www.ville.stfelicien.qc.ca/fr/citoyens/nouvelles-evenements/programme-biblioscope-a-la-bibliotheque-2021-06-01/)
-
-https://www.versants.com/engouement-pour-le-telescope/
-
-https://martel.ebsi.umontreal.ca/2020/02/18/bon-a-savoir-no-7/
