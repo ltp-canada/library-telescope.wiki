@@ -11,11 +11,11 @@
 
 [Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration) - 2022-07-07
 
-[link](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html)
+[Fraser Valley](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html) - 2018-04-30
 
-[Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931)
+[Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931) - 2019-06-18
 
-[Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7)
+[Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7) - 2019-08-29
 
 
 **En français**
