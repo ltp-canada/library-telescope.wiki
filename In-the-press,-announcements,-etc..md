@@ -5,7 +5,7 @@
 
 [Fraser Valley promotional video](https://www.fvrl.bc.ca/telescopes.php)
 
-[St. Catharines ON and Niagara RASC, 2021-07-21](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html)
+[St. Catharines ON and Niagara RASC, 2021-07-21](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html) - 2021-07-21
 
 [St. Catharines ON, 2021-07-26](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html)
 
