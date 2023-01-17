@@ -5,4 +5,5 @@ English:
 En français:
 
 [Club d'astronomie de Rimouski](http://www.astrorimouski.net/club/biblioscope/documentation/manuel/)
+
 [Vidéo, Ville de Saguenay](https://www.youtube.com/watch?v=hI9Woy9a_g8)
