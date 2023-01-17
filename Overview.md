@@ -22,6 +22,7 @@ Examples of telescopes that have been loaned out as library telescopes:
 * [Heritage 130mm](https://milehighastro.com/products/heritage-130-table-top-dobsonian) Dobsonian reflector
 * [Sky-Watcher 6" Dobsonians](https://www.skywatcher.com/product/dob-6-traditional/)
 * Heritage 76mm Minidob
+* [Celestron Firstscope 76mm](https://www.celestron.com/products/firstscope-telescope)
 
 Notable early adopters in Canada:
 * the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The FAAQ is maintaining a [list of libraries with _biblioscopes_ in Québec](https://faaq.org/wp/biblioscope/).
