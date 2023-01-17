@@ -22,6 +22,8 @@
 
 **En français**
 
+[FAAQ](https://faaq.org/wp/biblioscope/) 
+
 2016-12-26 [I.P.E.](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
 
 2019 Printemps [Rimouski](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
