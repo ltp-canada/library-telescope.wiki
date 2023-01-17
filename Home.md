@@ -8,7 +8,7 @@ Getting started info:
 
 [Overview](https://github.com/ltp-canada/library-telescope/wiki/Overview)
 
-[Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada)
+[Database of libraries in Canada having a library telescope program](https://www.librarytelescope.org/locations/canada), maintained by librarytelescope.org.
 
 [High-level stats for library telescopes in Canada](https://github.com/ltp-canada/library-telescope/wiki/High-level-stats-on-library-telescopes-in-Canada)
 
