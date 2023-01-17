@@ -29,13 +29,13 @@ Examples of telescopes that have been loaned out as library telescopes:
 * Ottawa, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
 
 
-Some early adopters in Canada:
+Some **early adopters** in Canada:
 * the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The FAAQ is maintaining a [list of libraries with _biblioscopes_ in Québec](https://faaq.org/wp/biblioscope/).
 * the [Fraser Valley Regional Library](https://fvrl.bibliocommons.com/v2/record/S21C1760575) in British Columbia, with some scopes donated by the Mission Heritage Association
 * the [Ottawa Public Library](https://ottawa.bibliocommons.com/v2/search?locale=en-CA&query=telescope&searchType=keyword&f_FORMAT=DEVICE&page=1)
 * the [Robertson Library](https://www.cbc.ca/news/canada/prince-edward-island/pei-library-telescope-1.3589579) at the University of Prince Edward Island, which loans items to the general public, and seems to have been the first to loan out a library telescope in Canada
 
-Somewhat strangely, these large population centres currently don't seem to have any library telescopes at all:
+Somewhat strangely, these **large population centres currently don't have any library telescopes at all**:
 * Toronto
 * Central Montréal (although _biblioscopes_ are found in Laval and the surrounding suburbs)
 * Vancouver
