@@ -1,5 +1,6 @@
+2016-12-26 [PEI](https://www.cbc.ca/news/canada/prince-edward-island/telescope-available-borrow-1.3912823)
 
- 2018-04-30 [Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411)
+2018-04-30 [Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411)
 
 2018-04-30 [Fraser Valley](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html)
 
