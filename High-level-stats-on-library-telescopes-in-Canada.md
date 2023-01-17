@@ -17,4 +17,4 @@ Pictures of details from the spreadsheet:
 
 
 
-[Dashboard-2023-0116-locations-1.pdf](https://github.com/ltp-canada/library-telescope/files/10435247/Dashboard-2023-0116-locations-1.pdf)
+![Dashboard-2023-0116-locations-1.pdf](https://github.com/ltp-canada/library-telescope/files/10435247/Dashboard-2023-0116-locations-1.pdf)
