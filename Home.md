@@ -1,7 +1,7 @@
 Getting started info: 
 * in this context, a *library telescope* is available to members of the public, typically through a public library.
 * see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general, and a more international perspective.
-* **you can contribute to these wiki pages directly**. All you need is a github.com account. Go for it.
+* **you can contribute to these wiki pages directly**. All you need is a [github.com account](https://github.com/join). Go for it.
 * see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
 
 ![oriontelescope](https://user-images.githubusercontent.com/122741267/212773012-9d970067-000e-4f5f-8ad5-ab5e0683f555.png)
