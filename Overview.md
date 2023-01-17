@@ -6,7 +6,7 @@ It has spread to other libraries in the [US](https://www.librarytelescope.org/lo
 
 The telescopes are purchased from manufacturers, and usually modified by volunteer amateur astronomers to make them more robust for heavy use by patrons who are often not familiar with such instruments. 
 
-Here's an example of a library telescope in The Netherlands. This _Orion StarBlast_ telescope has been modified to make it easier to maintain for the librarians, and easier to use for the patrons:
+Here's an example of a library telescope in The Netherlands, a modified _Orion StarBlast_ telescope:
 
 ![starblast-netherlands-small](https://user-images.githubusercontent.com/122741267/212572156-5253ab08-c3ba-4ed1-aff8-e94cbfbe36ff.png)
 
