@@ -30,7 +30,7 @@ Examples of telescopes that have been loaned out as library telescopes in Canada
 
 
 Some **early adopters** in Canada:
-* the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The FAAQ is maintaining a [list of libraries with _biblioscopes_ in Québec](https://faaq.org/wp/biblioscope/). [Rimouski appears to have been the first adopter](https://www.courrierfrontenac.qc.ca/actualite/nouveau-service-de-pret-de-telescopes/) in Québec.
+* the province of Québec, where *bibiloscopes* are usually supported by the enthusiasm of local astronomy clubs. The FAAQ is maintaining a [list of libraries with _biblioscopes_ in Québec](https://faaq.org/wp/biblioscope/). Rimouski appears to have been [the first adopter in Québec.](https://www.courrierfrontenac.qc.ca/actualite/nouveau-service-de-pret-de-telescopes/)
 * the [Fraser Valley Regional Library](https://fvrl.bibliocommons.com/v2/record/S21C1760575) in British Columbia (some scopes were donated by the Mission Heritage Association)
 * the [Ottawa Public Library](https://ottawa.bibliocommons.com/v2/search?locale=en-CA&query=telescope&searchType=keyword&f_FORMAT=DEVICE&page=1)
 * the [Robertson Library](https://www.cbc.ca/news/canada/prince-edward-island/pei-library-telescope-1.3589579) at the University of Prince Edward Island, which loans items to the general public, and seems to have been the first to loan out a library telescope in Canada
