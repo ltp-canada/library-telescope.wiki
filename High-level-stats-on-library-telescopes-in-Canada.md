@@ -15,6 +15,7 @@ Pictures of details from the spreadsheet:
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212780490-cab967cd-c9ac-47b0-bd56-5db9b238e3c2.png)
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
 
-The most popular models of library telescopes in Canada:
-* [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) Dobsonian reflector (popular in Québec and Ottawa)
-* [Celestron FirstScope 76mm](https://www.celestron.com/products/firstscope-telescope) (popular in the Fraser Valley)
+In Canada, notable hot spots for library telescopes are:
+* Québec - [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015)
+* Fraser Valley (BC) - [Celestron FirstScope 76mm](https://www.celestron.com/products/firstscope-telescope)
+* Ottawa - [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015)
