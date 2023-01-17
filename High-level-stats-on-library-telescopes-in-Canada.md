@@ -14,3 +14,7 @@ Pictures of details from the spreadsheet:
 
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212780490-cab967cd-c9ac-47b0-bd56-5db9b238e3c2.png)
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
+
+The most popular models of library telescopes in Canada:
+* Orion StarBlast 4.5" Dobsonian (focal length of 114mm)
+* Celestron FirstScope 76mm 
