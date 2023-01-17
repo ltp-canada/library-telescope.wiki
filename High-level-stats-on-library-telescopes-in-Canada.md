@@ -16,7 +16,7 @@ Pictures of details from the spreadsheet:
 ![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
 
 **Notable hot spots** for library telescopes in Canada:
-* Québec, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
+* Québec, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular as a _biblioscope_
 * Fraser Valley (BC), where the [Sky-Watcher Heritage (76mm) Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) is popular
 * Ottawa, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
 
