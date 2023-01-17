@@ -1,6 +1,6 @@
 Getting started info: 
 * in this context, a *library telescope* is available to members of the public, typically through a public library.
-* see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general.
+* see [librarytelescope.org](https://www.librarytelescope.org/) for more information on library telescopes in general, and a more international perspective.
 * **you can contribute to these wiki pages directly**. All you need is a github.com account. Go for it.
 * see the [github docs for editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
 
