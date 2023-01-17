@@ -25,7 +25,7 @@ Examples of telescopes that have been loaned out as library telescopes:
 
 **Notable hot spots** for library telescopes in Canada:
 * Québec, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular as a _biblioscope_
-* Fraser Valley (BC), where the [Sky-Watcher Heritage (76mm) Dobsonian](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) is popular
+* Fraser Valley (BC), where the [Sky-Watcher Heritage (76mm)](https://telescopestobuy.com/skywatcher-heritage-76-mini-dobsonian-review/) is popular
 * Ottawa, where the [Orion StarBlast 4.5" (114mm)](https://optcorp.com/products/orion-starblast-4-5-reflector-telescope-10015) is popular
 
 
