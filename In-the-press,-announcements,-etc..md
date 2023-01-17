@@ -9,13 +9,14 @@
 
 2019-06-18 [Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931)
 
+2019-08-29 [Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7)
+
 2021-07-21 [St. Catharines ON](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html)
 
 2021-07-26 [St. Catharines ON](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html)
 
 2022-07-07 [Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration)
 
-2019-08-29 [Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7)
 
 
 **En français**
