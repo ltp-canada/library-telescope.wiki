@@ -1,0 +1,37 @@
+
+[Fraser Valley](https://www.cbc.ca/news/canada/british-columbia/check-out-the-night-sky-by-checking-out-a-library-telescope-1.4641411)
+
+[Fraser Valley](https://www.peacearchnews.com/community/see-whats-up-when-you-borrow-a-telescope-from-the-library/)
+
+[Fraser Valley promotional video](https://www.fvrl.bc.ca/telescopes.php)
+
+[St. Catharines ON and Niagara RASC, 2021-07-21](https://www.stcatharinesstandard.ca/life/2021/07/21/st-catharines-library-adds-stargazing-to-its-collection.html)
+
+[St. Catharines ON, 2021-07-26](https://www.thestar.com/news/canada/2021/07/26/st-catharines-library-now-lending-out-telescopes.html)
+
+[Cornerbrook NL, audio](https://www.cbc.ca/listen/live-radio/1-210-cbc-newfoundland-morning/clip/15923616-corner-brooks-public-library-getting-tool-learning-exploration)
+
+[link](https://ca.news.yahoo.com/check-night-sky-checking-library-204244231.html)
+
+[Coquitlam BC](https://www.tricitynews.com/local-news/telescopes-will-soon-be-on-loan-at-coquitlam-public-library-3101931)
+
+[Pickering ON](https://www.pickering.ca/Modules/News/index.aspx?newsId=fdde0c52-6890-4b06-ba1a-505d7bedbea7)
+
+
+En français
+
+[Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
+
+[I du P-E](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
+
+[La Malbaie](https://www.ville.lamalbaie.qc.ca/lancement-du-programme-biblioscope-a-la-bibliotheque-laure-conan/)
+
+[La Malbaie](https://cihofm.com/news/a-la-malbaie-les-usagers-de-la-bibliotheque-laure-conan-pourront-emprunter-des-telescopes/)
+
+[loisirmunicipal.qc.ca](https://loisirmunicipal.qc.ca/wp-content/uploads/2019/12/AFv42n2_p42_pratiques-exemplaires.pdf)
+
+[Saint-Félicien](https://www.ville.stfelicien.qc.ca/fr/citoyens/nouvelles-evenements/programme-biblioscope-a-la-bibliotheque-2021-06-01/)
+
+https://www.versants.com/engouement-pour-le-telescope/
+
+https://martel.ebsi.umontreal.ca/2020/02/18/bon-a-savoir-no-7/
