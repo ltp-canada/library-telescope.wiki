@@ -22,11 +22,11 @@
 
 **En français**
 
-[Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
+2020-02-14 [Lac St. Jean](https://ici.radio-canada.ca/nouvelle/1522416/telescope-bibliotheque-ciel-astre-pret)
 
-[I du P-E](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
+2016-12-26 [I.P.E.](https://ici.radio-canada.ca/nouvelle/1007998/telescope-location-ipe)
 
-[La Malbaie](https://www.ville.lamalbaie.qc.ca/lancement-du-programme-biblioscope-a-la-bibliotheque-laure-conan/)
+2022-09-09 [La Malbaie](https://www.ville.lamalbaie.qc.ca/lancement-du-programme-biblioscope-a-la-bibliotheque-laure-conan/)
 
 [La Malbaie](https://cihofm.com/news/a-la-malbaie-les-usagers-de-la-bibliotheque-laure-conan-pourront-emprunter-des-telescopes/)
 
