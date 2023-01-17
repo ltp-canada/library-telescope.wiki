@@ -18,3 +18,6 @@ Pictures of details from the spreadsheet:
 
 Here is a [worldwide summary](https://github.com/ltp-canada/library-telescope/files/10435247/Dashboard-2023-0116-locations-1.pdf) of known library branches from the kind folks at [librarytelescope.org](https://www.librarytelescope.org/).
 
+
+![worldwide-summary-2023-01](https://user-images.githubusercontent.com/122741267/212907400-370e5328-d179-4268-bcf7-d23ac7a09d4b.png)
+
