@@ -1,4 +1,4 @@
-Here are some basic high-level stats compiled in January 2023.
+Here are some basic high-level stats, as of January 13, 2023.
 
 Attached is a spreadsheet named [CanadaSummaryExcel.xls](https://github.com/ltp-canada/library-telescope/files/10429974/CanadaSummaryExcel.xls)
 
