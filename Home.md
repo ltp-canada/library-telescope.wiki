@@ -18,4 +18,6 @@ Getting started info:
 
 [Instruction manuals](https://github.com/ltp-canada/library-telescope/wiki/Instruction-manuals)
 
+[In the press, announcements, etc.](https://github.com/ltp-canada/library-telescope/wiki/In-the-press,-announcements,-etc.)
+
 [3D printing of components](https://github.com/ltp-canada/library-telescope/wiki/3D-printing-of-components)
