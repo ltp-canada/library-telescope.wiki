@@ -10,6 +10,6 @@ En français:
 
 [Ville de Saguenay](https://www.youtube.com/watch?v=hI9Woy9a_g8) (vidéo)
 
-[Baie-Saint-Paul] (https://www.dropbox.com/s/m7vj10mmlq45020/Biblioscope%20-%20Manuel.pdf?dl=0)
+[Baie-Saint-Paul](https://www.dropbox.com/s/m7vj10mmlq45020/Biblioscope%20-%20Manuel.pdf?dl=0)
 
-[La Malbaie] (https://www.dropbox.com/s/atsrno1kho7n0hf/Biblioscope%20-%20Manuel.pdf?dl=0)
+[La Malbaie](https://www.dropbox.com/s/atsrno1kho7n0hf/Biblioscope%20-%20Manuel.pdf?dl=0)
