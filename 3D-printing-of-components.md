@@ -1,5 +1,5 @@
 Known .stl files for 3D printing parts of a library telescope:
-* [Hacks and fixes page](https://www.librarytelescope.org/program-admin/hacks-and-fixes) on librarytelescope.org
+* [Hacks and fixes page](https://www.librarytelescope.org/program-admin/hacks-and-fixes) on librarytelescope.org. See also this [list of resources](https://www.librarytelescope.org/events/resources-from-past-webinars/3dprinting), and this [webinar with Chuck Simms](https://www.youtube.com/watch?v=11hJRbvhUZQ).
 * [Thingiverse](https://www.thingiverse.com) is a good general source for .stl files. Here are its search results for ["StarBlast"](https://www.thingiverse.com/search?q=starblast&page=1&type=things&sort=relevant) and ["librarytelescope"](https://www.thingiverse.com/search?q=librarytelescope&page=1&type=things&sort=relevant)
 
 
