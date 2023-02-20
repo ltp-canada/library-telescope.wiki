@@ -12,8 +12,10 @@ According to this data, **about 3.0% of public library branches in Canada have a
 
 Pictures of details from the spreadsheet:
 
-![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212780490-cab967cd-c9ac-47b0-bd56-5db9b238e3c2.png)
-![stats-canada-core-table](https://user-images.githubusercontent.com/122741267/212558159-1b1fc67d-8a83-445e-9ae1-e2aa30765d12.png)
+![stats-canada-core-table](https://user-images.githubusercontent.com/13220806/220202626-de750550-b1ab-4484-a53c-87c5ff3568d2.png)
+
+![stats-canada-graph](https://user-images.githubusercontent.com/13220806/220202650-06f1fa14-cd9f-4fed-9d2a-ec9af9d474ec.png)
+
 
 
 For comparison, here is a [worldwide summary](https://github.com/ltp-canada/library-telescope/files/10435247/Dashboard-2023-0116-locations-1.pdf) of known library branches from the kind folks at [librarytelescope.org](https://www.librarytelescope.org/).
